@@ -1,0 +1,25 @@
+{
+  "static_forbidden_hits": [],
+  "cross_file_consistency": {
+    "B_j_max_diff_usd_m": 7.450580596923828e-09,
+    "donor_count_match": true,
+    "vat_five_set_lambdas_present": [
+      0.0,
+      0.01,
+      0.05,
+      0.1,
+      1.0
+    ]
+  },
+  "multi_metric_perturbation_passed": true,
+  "gate2_en_ja_perturbation_passed": true,
+  "inconsistent_data_rejected": true,
+  "perturbed_tokens_verified": {
+    "D_plus_E": "$6,923.97B",
+    "donor_count": "77 Observed Donors",
+    "vat_set_D": "$25.48B",
+    "g2_pre_DE": "61.23%",
+    "g2_scen_min_DE": "51.77%",
+    "g2_lmic_max": "-12.34M"
+  }
+}

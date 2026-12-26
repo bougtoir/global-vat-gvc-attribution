@@ -1,0 +1,21 @@
+{
+  "hfce_basic_world_usd_m": 51015156.91260001,
+  "hfce_tls_world_usd_m": 3107169.95,
+  "hfce_tls_pct_of_basic": 6.090679982271256,
+  "illustrative_sensitivity_range_lam05_baseline": {
+    "cross_border_min_usd_m": 36154.1601475717,
+    "cross_border_max_usd_m": 57593.535133860845,
+    "DE_share_min_pct": 56.75065990386474,
+    "DE_share_max_pct": 63.950402497048536,
+    "donor_net_losers_min": 48,
+    "donor_net_losers_max": 54,
+    "lmic_donor_net_min_usd_m": -628.4194222483354,
+    "lmic_donor_net_max_usd_m": -49.40949516148788
+  },
+  "scope_guardrails": [
+    "Scenarios S1-S5 are illustrative taxability sensitivity scenarios, NOT estimated statutory effective VAT rates or mathematically guaranteed bounds.",
+    "Baseline keeps firm-level invoice-credit VAT collection unchanged; evaluates ex-post clearing of fraction lambda of R_j.",
+    "No welfare, pass-through, trade-incentive, or WTO/treaty compliance claims are made.",
+    "Prior-art audit is directly verified against primary publishers/repositories (w23167 retracted; CFC & South Centre 9 Sep 2026 included as closest prior policy initiative)."
+  ]
+}

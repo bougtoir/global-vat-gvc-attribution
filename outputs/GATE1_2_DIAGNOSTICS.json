@@ -1,0 +1,412 @@
+{
+  "runtime_sec": 13.044,
+  "input_audit": {
+    "N_country_sectors": 4050,
+    "C_areas": 81,
+    "S_sectors": 50,
+    "zero_output_count": 51,
+    "zero_output_labels_sample": [
+      "AGO_T",
+      "AUS_T",
+      "BEL_B05",
+      "BEL_B06",
+      "BEL_B07",
+      "BGD_T",
+      "BLR_T",
+      "BRN_C29",
+      "CHE_B05",
+      "CHL_C29",
+      "CHL_T",
+      "CHN_T",
+      "CYP_B05",
+      "DEU_B07",
+      "DNK_B05"
+    ],
+    "zero_output_violations_count": 0,
+    "zero_output_violations": [],
+    "max_abs_x_row_minus_x_col": 0.0,
+    "max_abs_row_balance_err": 238.60580000001937,
+    "max_rel_row_balance_err": 0.01870000000000005,
+    "max_abs_col_balance_err": 82.03199999779463,
+    "max_rel_col_balance_err": 0.011200000000003096,
+    "worst_row_balance_label": "USA_L",
+    "worst_col_balance_label": "CHN_L",
+    "total_world_VA_usd_million": 93807589.819,
+    "total_world_TLS_interm_usd_million": 2472880.7324,
+    "total_world_Y_all_usd_million": 96281234.02130002,
+    "neg_va_count": 2,
+    "neg_va_min": -16.6982,
+    "neg_va_records": [
+      {
+        "label": "ISL_C21",
+        "VA": -16.6982,
+        "x": 66.9065
+      },
+      {
+        "label": "CYP_H51",
+        "VA": -6.3852,
+        "x": 75.3233
+      }
+    ],
+    "neg_tls_interm_count": 134,
+    "neg_tls_interm_min": -6589.079,
+    "neg_z_count": 0,
+    "neg_z_min": 0.0,
+    "fd_negative_audit": {
+      "HFCE": {
+        "total_sum": 51015156.9126,
+        "neg_cell_count": 0,
+        "min_value": 0.0,
+        "neg_sum": 0.0
+      },
+      "NPISH": {
+        "total_sum": 1196319.7697,
+        "neg_cell_count": 0,
+        "min_value": 0.0,
+        "neg_sum": 0.0
+      },
+      "GGFC": {
+        "total_sum": 16453746.193200005,
+        "neg_cell_count": 0,
+        "min_value": 0.0,
+        "neg_sum": 0.0
+      },
+      "GFCF": {
+        "total_sum": 25701230.721300017,
+        "neg_cell_count": 0,
+        "min_value": 0.0,
+        "neg_sum": 0.0
+      },
+      "INVNT": {
+        "total_sum": 1063347.7515,
+        "neg_cell_count": 189,
+        "min_value": -553.1432,
+        "neg_sum": -1904.9816999999996
+      },
+      "DPABR": {
+        "total_sum": 851432.673,
+        "neg_cell_count": 0,
+        "min_value": 0.0,
+        "neg_sum": 0.0
+      }
+    }
+  },
+  "leontief_conditioning": {
+    "factor_time_sec": 0.7089361880002798,
+    "adjoint_solve_time_sec": 0.06612364200009324,
+    "spectral_radius_A": 0.5947016446847545,
+    "rcond_1": 0.11369101984634711,
+    "cond_1_est": 8.795769457882384,
+    "adjoint_rel_residual": 1.5543122344752192e-15
+  },
+  "hfce_checks": {
+    "world_B_usd_m": 49916214.01443563,
+    "world_F_usd_m": 51015156.91259993,
+    "world_embodied_TLS_usd_m": 1098871.7943647346,
+    "world_direct_TLS_on_HFCE_usd_m": 3107169.95,
+    "max_abs_diff_E_vs_forward": 1.862645149230957e-09,
+    "max_rel_diff_E_vs_forward": 2.1823771652919723e-15,
+    "forward_rel_residual": 3.504935956800711e-16,
+    "max_abs_bridge_residual": 56.76192653135513,
+    "neg_E_count": 0,
+    "neg_E_min": 0.0,
+    "neg_a_count": 0,
+    "neg_a_min": 0.0006978074955745885
+  },
+  "all_fd_checks": {
+    "world_B_usd_m": 93808254.73876634,
+    "world_F_usd_m": 96281234.02130003,
+    "max_abs_diff_E_vs_forward": 3.725290298461914e-09,
+    "forward_rel_residual": 4.2261476888450183e-16,
+    "max_abs_bridge_residual": 66.84235997090582,
+    "max_abs_va_origin_minus_direct": 242.4183625280857,
+    "max_abs_external_balance_identity_residual": 3.069448847672902,
+    "corr_net_va_vs_net_exports_basic": 0.998471086694946
+  },
+  "gmres_independent_check": {
+    "max_abs_diff": 2.649401722010225e-06,
+    "samples": [
+      {
+        "dest": "USA",
+        "max_abs_diff_gmres_vs_numpy": 2.649401722010225e-06
+      },
+      {
+        "dest": "JPN",
+        "max_abs_diff_gmres_vs_numpy": 4.032699507661164e-07
+      },
+      {
+        "dest": "CHN",
+        "max_abs_diff_gmres_vs_numpy": 5.471229087561369e-07
+      },
+      {
+        "dest": "SEN",
+        "max_abs_diff_gmres_vs_numpy": 3.3606966098886915e-09
+      },
+      {
+        "dest": "ROW",
+        "max_abs_diff_gmres_vs_numpy": 2.080851118080318e-07
+      }
+    ]
+  },
+  "tiva_2025_v1_1_benchmark": {
+    "n_cells": 6561,
+    "world_total_icio_va_only_usd_m": 93808254.73876634,
+    "world_total_icio_va_plus_tls_usd_m": 96281140.66522945,
+    "world_total_tiva_usd_m": 96281170.974,
+    "world_total_rel_diff_va_only_pct": 2.5684318233951027,
+    "world_total_rel_diff_va_plus_tls_pct": 3.1479436992371245e-05,
+    "pearson_r_va_only_6561": 0.9999060648569956,
+    "pearson_r_va_plus_tls_6561": 0.9999995144017298,
+    "median_rel_diff_va_only_pct_all": 3.462653239714284,
+    "median_rel_diff_va_plus_tls_pct_all": 0.13043456158631372,
+    "p95_rel_diff_va_plus_tls_pct_all": 1.10548401842804,
+    "median_rel_diff_va_plus_tls_pct_excl_CHN_MEX": 0.118468253089338,
+    "p95_rel_diff_va_plus_tls_pct_excl_CHN_MEX": 0.8259795033531537,
+    "max_abs_diff_va_plus_tls_usd_m_excl_CHN_MEX": 5079.813394241035,
+    "origin_marginal_median_rel_diff_va_plus_tls_pct": 9.26362018208371e-05,
+    "dest_marginal_median_rel_diff_va_plus_tls_pct": 9.453607271444299e-05,
+    "top_15_discrepancies": [
+      {
+        "origin": "CHN",
+        "destination": "CHN",
+        "icio_va_only_usd_m": 13963166.911468405,
+        "icio_va_plus_tls_usd_m": 14512206.570360914,
+        "tiva_official_usd_m": 14534091.026,
+        "diff_va_plus_tls_usd_m": -21884.455639086664,
+        "rel_diff_va_plus_tls_pct": 0.15057326667307652
+      },
+      {
+        "origin": "MEX",
+        "destination": "MEX",
+        "icio_va_only_usd_m": 1027245.2932813513,
+        "icio_va_plus_tls_usd_m": 1037264.6167890279,
+        "tiva_official_usd_m": 1053600.381,
+        "diff_va_plus_tls_usd_m": -16335.76421097212,
+        "rel_diff_va_plus_tls_pct": 1.5504706058920947
+      },
+      {
+        "origin": "MEX",
+        "destination": "USA",
+        "icio_va_only_usd_m": 261833.4785418124,
+        "icio_va_plus_tls_usd_m": 268444.2488817736,
+        "tiva_official_usd_m": 256468.892,
+        "diff_va_plus_tls_usd_m": 11975.356881773623,
+        "rel_diff_va_plus_tls_pct": 4.669321409075072
+      },
+      {
+        "origin": "USA",
+        "destination": "MEX",
+        "icio_va_only_usd_m": 184468.02558511947,
+        "icio_va_plus_tls_usd_m": 187383.04010201854,
+        "tiva_official_usd_m": 181188.037,
+        "diff_va_plus_tls_usd_m": 6195.003102018527,
+        "rel_diff_va_plus_tls_pct": 3.4191016165258894
+      },
+      {
+        "origin": "USA",
+        "destination": "USA",
+        "icio_va_only_usd_m": 22607435.744879708,
+        "icio_va_plus_tls_usd_m": 22832029.86360576,
+        "tiva_official_usd_m": 22837109.677,
+        "diff_va_plus_tls_usd_m": -5079.813394241035,
+        "rel_diff_va_plus_tls_pct": 0.0222436791086443
+      },
+      {
+        "origin": "CHN",
+        "destination": "USA",
+        "icio_va_only_usd_m": 520095.6957300604,
+        "icio_va_plus_tls_usd_m": 545687.1173433367,
+        "tiva_official_usd_m": 542685.369,
+        "diff_va_plus_tls_usd_m": 3001.748343336745,
+        "rel_diff_va_plus_tls_pct": 0.553128666222941
+      },
+      {
+        "origin": "TWN",
+        "destination": "CHN",
+        "icio_va_only_usd_m": 101470.05324119283,
+        "icio_va_plus_tls_usd_m": 102499.92385252999,
+        "tiva_official_usd_m": 99560.839,
+        "diff_va_plus_tls_usd_m": 2939.0848525299807,
+        "rel_diff_va_plus_tls_pct": 2.9520491008819043
+      },
+      {
+        "origin": "CHN",
+        "destination": "MEX",
+        "icio_va_only_usd_m": 76774.97661382829,
+        "icio_va_plus_tls_usd_m": 80566.3084561977,
+        "tiva_official_usd_m": 77983.209,
+        "diff_va_plus_tls_usd_m": 2583.0994561976986,
+        "rel_diff_va_plus_tls_pct": 3.3123790227684764
+      },
+      {
+        "origin": "KOR",
+        "destination": "CHN",
+        "icio_va_only_usd_m": 104243.59582315678,
+        "icio_va_plus_tls_usd_m": 109139.59604949747,
+        "tiva_official_usd_m": 106848.057,
+        "diff_va_plus_tls_usd_m": 2291.539049497471,
+        "rel_diff_va_plus_tls_pct": 2.1446707725321303
+      },
+      {
+        "origin": "JPN",
+        "destination": "CHN",
+        "icio_va_only_usd_m": 132899.33142285523,
+        "icio_va_plus_tls_usd_m": 140350.11751193678,
+        "tiva_official_usd_m": 138540.682,
+        "diff_va_plus_tls_usd_m": 1809.4355119367829,
+        "rel_diff_va_plus_tls_pct": 1.3060679980893863
+      },
+      {
+        "origin": "USA",
+        "destination": "CHN",
+        "icio_va_only_usd_m": 226847.32877542774,
+        "icio_va_plus_tls_usd_m": 229876.570788846,
+        "tiva_official_usd_m": 228142.509,
+        "diff_va_plus_tls_usd_m": 1734.061788846011,
+        "rel_diff_va_plus_tls_pct": 0.760078337196691
+      },
+      {
+        "origin": "ROW",
+        "destination": "CHN",
+        "icio_va_only_usd_m": 213015.90275985544,
+        "icio_va_plus_tls_usd_m": 214573.97006105885,
+        "tiva_official_usd_m": 212911.079,
+        "diff_va_plus_tls_usd_m": 1662.89106105885,
+        "rel_diff_va_plus_tls_pct": 0.7810260832217426
+      },
+      {
+        "origin": "CHN",
+        "destination": "ROW",
+        "icio_va_only_usd_m": 193828.37236930383,
+        "icio_va_plus_tls_usd_m": 202705.03116668333,
+        "tiva_official_usd_m": 201311.114,
+        "diff_va_plus_tls_usd_m": 1393.917166683328,
+        "rel_diff_va_plus_tls_pct": 0.6924193796291486
+      },
+      {
+        "origin": "CHN",
+        "destination": "JPN",
+        "icio_va_only_usd_m": 175034.65666089894,
+        "icio_va_plus_tls_usd_m": 182903.45496978544,
+        "tiva_official_usd_m": 181512.299,
+        "diff_va_plus_tls_usd_m": 1391.155969785439,
+        "rel_diff_va_plus_tls_pct": 0.7664251830039567
+      },
+      {
+        "origin": "CHN",
+        "destination": "DEU",
+        "icio_va_only_usd_m": 129007.85309356802,
+        "icio_va_plus_tls_usd_m": 135166.4873751695,
+        "tiva_official_usd_m": 133983.889,
+        "diff_va_plus_tls_usd_m": 1182.598375169502,
+        "rel_diff_va_plus_tls_pct": 0.8826422221327687
+      }
+    ],
+    "gate0_subset": [
+      {
+        "area": "JPN",
+        "icio_va_only_origin": 3872515.745995006,
+        "icio_va_plus_tls_origin": 4043736.177771291,
+        "tiva_fdva_origin": 4043736.5760000004,
+        "origin_rel_diff_va_plus_tls_pct": 9.848037863886398e-06,
+        "icio_va_only_dest": 4060487.293279744,
+        "icio_va_plus_tls_dest": 4217694.404400251,
+        "tiva_fdva_dest": 4217694.9459999995,
+        "dest_rel_diff_va_plus_tls_pct": 1.2841131366548901e-05,
+        "icio_va_plus_tls_net_10pct_usd_m": -17395.822662895964,
+        "tiva_net_10pct_usd_m": -17395.83699999992
+      },
+      {
+        "area": "USA",
+        "icio_va_only_origin": 24836423.340162527,
+        "icio_va_plus_tls_origin": 25088104.56327603,
+        "tiva_fdva_origin": 25088105.389000002,
+        "origin_rel_diff_va_plus_tls_pct": 3.291296649820307e-06,
+        "icio_va_only_dest": 25713591.86051137,
+        "icio_va_plus_tls_dest": 26050114.217770047,
+        "tiva_fdva_dest": 26050115.873999998,
+        "dest_rel_diff_va_plus_tls_pct": 6.357860204916238e-06,
+        "icio_va_plus_tls_net_10pct_usd_m": -96200.96544940174,
+        "tiva_net_10pct_usd_m": -96201.04849999957
+      },
+      {
+        "area": "CHN",
+        "icio_va_only_origin": 16534919.58278891,
+        "icio_va_plus_tls_origin": 17205205.71615105,
+        "tiva_fdva_origin": 17205206.865000002,
+        "origin_rel_diff_va_plus_tls_pct": 6.677332971799083e-06,
+        "icio_va_only_dest": 16044397.899121126,
+        "icio_va_plus_tls_dest": 16650387.033540057,
+        "tiva_fdva_dest": 16650388.256999997,
+        "dest_rel_diff_va_plus_tls_pct": 7.347936405563063e-06,
+        "icio_va_plus_tls_net_10pct_usd_m": 55481.86826109942,
+        "tiva_net_10pct_usd_m": 55481.86080000047
+      },
+      {
+        "area": "DEU",
+        "icio_va_only_origin": 3690809.897882131,
+        "icio_va_plus_tls_origin": 3821049.462536396,
+        "tiva_fdva_origin": 3821050.008,
+        "origin_rel_diff_va_plus_tls_pct": 1.4275228085976797e-05,
+        "icio_va_only_dest": 3638719.125236514,
+        "icio_va_plus_tls_dest": 3758041.61210993,
+        "tiva_fdva_dest": 3758042.499999999,
+        "dest_rel_diff_va_plus_tls_pct": 2.3626397766385558e-05,
+        "icio_va_plus_tls_net_10pct_usd_m": 6300.785042646621,
+        "tiva_net_10pct_usd_m": 6300.750800000085
+      },
+      {
+        "area": "KOR",
+        "icio_va_only_origin": 1655987.8881826634,
+        "icio_va_plus_tls_origin": 1721266.5577459608,
+        "tiva_fdva_origin": 1721266.8879999998,
+        "origin_rel_diff_va_plus_tls_pct": 1.9186684025066744e-05,
+        "icio_va_only_dest": 1675326.4569086314,
+        "icio_va_plus_tls_dest": 1731597.375882608,
+        "tiva_fdva_dest": 1731597.7490000003,
+        "dest_rel_diff_va_plus_tls_pct": 2.1547578970492377e-05,
+        "icio_va_plus_tls_net_10pct_usd_m": -1033.081813664711,
+        "tiva_net_10pct_usd_m": -1033.08610000005
+      },
+      {
+        "area": "VNM",
+        "icio_va_only_origin": 378295.75252190407,
+        "icio_va_plus_tls_origin": 402017.1426395444,
+        "tiva_fdva_origin": 402017.41599999997,
+        "origin_rel_diff_va_plus_tls_pct": 6.799716746184831e-05,
+        "icio_va_only_dest": 374863.2531216458,
+        "icio_va_plus_tls_dest": 393143.0783204223,
+        "tiva_fdva_dest": 393143.384,
+        "dest_rel_diff_va_plus_tls_pct": 7.775269536109218e-05,
+        "icio_va_plus_tls_net_10pct_usd_m": 887.4064319122059,
+        "tiva_net_10pct_usd_m": 887.4031999999949
+      },
+      {
+        "area": "SAU",
+        "icio_va_only_origin": 1052003.5913313183,
+        "icio_va_plus_tls_origin": 1066215.3299554891,
+        "tiva_fdva_origin": 1066215.872,
+        "origin_rel_diff_va_plus_tls_pct": 5.0838158112886956e-05,
+        "icio_va_only_dest": 860883.3059236861,
+        "icio_va_plus_tls_dest": 879515.948190247,
+        "tiva_fdva_dest": 879516.305,
+        "dest_rel_diff_va_plus_tls_pct": 4.056886165325674e-05,
+        "icio_va_plus_tls_net_10pct_usd_m": 18669.93817652421,
+        "tiva_net_10pct_usd_m": 18669.95669999999
+      },
+      {
+        "area": "SEN",
+        "icio_va_only_origin": 25516.186958979662,
+        "icio_va_plus_tls_origin": 26151.978630480982,
+        "tiva_fdva_origin": 26152.438000000002,
+        "origin_rel_diff_va_plus_tls_pct": 0.0017565074392669395,
+        "icio_va_only_dest": 31460.021922577373,
+        "icio_va_plus_tls_dest": 32373.561928849216,
+        "tiva_fdva_dest": 32373.955,
+        "dest_rel_diff_va_plus_tls_pct": 0.0012141585752668924,
+        "icio_va_plus_tls_net_10pct_usd_m": -622.1583298368234,
+        "tiva_net_10pct_usd_m": -622.1517
+      }
+    ]
+  }
+}

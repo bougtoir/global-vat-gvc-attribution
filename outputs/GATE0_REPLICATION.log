@@ -1,0 +1,12 @@
+{
+  "gate0_csv_path": "data/gate0_reference/oecd_fdva_2022_browser_extract.csv",
+  "gate0_csv_sha256": "944f4c81fd4712b5b2a43df52b643e4c0a9dd37932e1bd5cf432aa50e4e843f8",
+  "fresh_xml_path": "data/raw/gate0_sdmx_tiva2025_v1_1.xml",
+  "fresh_xml_sha256": "610c9624baa9ce7bcaaceaea46cffb18968356c3ee5f934fddb3d86c0f184bf5",
+  "fresh_xml_bytes": 41599,
+  "total_cells": 81,
+  "exact_matches": 81,
+  "mismatches": 0,
+  "max_abs_diff_usd_million": "0",
+  "status": "PASS_EXACT_81_OF_81"
+}

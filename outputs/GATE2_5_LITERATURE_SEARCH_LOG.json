@@ -1,0 +1,25 @@
+{
+  "audit_stage": "Gate 2.5.2 Mandatory Prior-Art Verification",
+  "retracted_erroneous_citations": [
+    {
+      "erroneous_id": "NBER w23167 (DOI 10.3386/w23167)",
+      "actual_work": "Kyriakos Chousakos & Gary Gorton (2017), 'Bank Health Post-Crisis'",
+      "action": "Permanently removed; replaced with verified Li & Whalley (2012 NBER w17919 / 2017 CESifo Economic Studies 63(1), 24-44, DOI 10.1093/cesifo/ifw013)."
+    }
+  ],
+  "closest_prior_policy_initiative": "PA01_CFC_SouthCentre_2026 (9 Sep 2026 official announcement; concept paper PDF not posted on announcement page)",
+  "total_verified_entries": 14,
+  "reading_status_counts": {
+    "METADATA_VERIFIED_PAYWALLED": 4,
+    "METADATA_VERIFIED": 2,
+    "METADATA_VERIFIED_OPEN_REPO_INDEX": 2,
+    "OFFICIAL_ANNOUNCEMENT_FULL_TEXT_READ (concept paper PDF unavailable on page)": 1,
+    "FULL_TEXT_WORKING_PAPER_PDF_READ (pre-peer-review working paper)": 1,
+    "ABSTRACT_AND_METADATA_VERIFIED (NBER PDF HTTP 403; CESifo paywalled)": 1,
+    "METADATA_VERIFIED_OPEN_WP_INDEX": 1,
+    "ABSTRACT_AND_METADATA_VERIFIED": 1,
+    "OFFICIAL_DOCUMENTATION_AND_DATA_VERIFIED": 1
+  },
+  "unresolved_blocking_prior_art_conflict": false,
+  "novelty_verdict": "DISTINCT_QUANTITATIVE_CONTRIBUTION_CONFIRMED_WITH_EXPLICIT_ATTRIBUTION_TO_CFC_2026"
+}

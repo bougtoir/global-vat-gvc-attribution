@@ -1,0 +1,179 @@
+{
+  "audit_method": "Standalone NumPy/SciPy verification from extracted NPZ archives (zero imports from src/)",
+  "audit_tensors_zip_sha256": "5dbc12b1b27b1e1199f55e498fe76379a9db52356f1177aaed3df3c970335419",
+  "vat_rows_checked": 140,
+  "max_errors": {
+    "country_panel_csv_vs_parquet_usd_m": 1.862645149230957e-09,
+    "weight_matrix_and_colsum_err": 1.6653345369377348e-15,
+    "five_set_share_and_total_err": 1.4901161193847656e-08,
+    "vat_clearing_7yr_err": 3.4924596548080444e-10,
+    "country_panel_tau10_err_usd_m": 4.656612873077393e-10,
+    "tax_scenarios_6x81_err": 2.3283064365386963e-10
+  },
+  "rank_stability_summary_vs_2022": {
+    "min_spearman_O_minus_D_net_vs_2022": 0.7389114724480577,
+    "min_spearman_O_minus_S_net_vs_2022": 0.8267841011743451,
+    "min_sign_agreement_O_minus_D_vs_2022_pct": 83.9506172839506
+  },
+  "rank_stability_by_year": {
+    "2016": {
+      "spearman_O_minus_D_vs_2022": 0.7389114724480577,
+      "spearman_O_minus_S_vs_2022": 0.8267841011743451,
+      "sign_agreement_O_minus_D_vs_2022_pct": 85.18518518518519
+    },
+    "2017": {
+      "spearman_O_minus_D_vs_2022": 0.7845302619692863,
+      "spearman_O_minus_S_vs_2022": 0.8376016260162601,
+      "sign_agreement_O_minus_D_vs_2022_pct": 90.12345679012346
+    },
+    "2018": {
+      "spearman_O_minus_D_vs_2022": 0.804223125564589,
+      "spearman_O_minus_S_vs_2022": 0.8278681120144534,
+      "sign_agreement_O_minus_D_vs_2022_pct": 90.12345679012346
+    },
+    "2019": {
+      "spearman_O_minus_D_vs_2022": 0.8185411020776874,
+      "spearman_O_minus_S_vs_2022": 0.8551716350496839,
+      "sign_agreement_O_minus_D_vs_2022_pct": 87.65432098765432
+    },
+    "2020": {
+      "spearman_O_minus_D_vs_2022": 0.7751355013550135,
+      "spearman_O_minus_S_vs_2022": 0.859304426377597,
+      "sign_agreement_O_minus_D_vs_2022_pct": 83.9506172839506
+    },
+    "2021": {
+      "spearman_O_minus_D_vs_2022": 0.8710930442637759,
+      "spearman_O_minus_S_vs_2022": 0.9200316169828364,
+      "sign_agreement_O_minus_D_vs_2022_pct": 85.18518518518519
+    },
+    "2022": {
+      "spearman_O_minus_D_vs_2022": 0.9999999999999999,
+      "spearman_O_minus_S_vs_2022": 0.9999999999999999,
+      "sign_agreement_O_minus_D_vs_2022_pct": 100.0
+    }
+  },
+  "yearly_hfce_checks": {
+    "2016": {
+      "n_donors": 66,
+      "world_B_usd_m": 38618631.96954526,
+      "DE_share_of_foreign_pct": 53.57491205188079,
+      "DE_share_excl_ROW_pct": 54.575097369219705,
+      "half_L1_O_minus_D_tau10_usd_m": 118474.95045492679,
+      "half_L1_O_minus_S_tau10_usd_m": 50832.659929215704,
+      "vat_lam05_base_cb_usd_m": 28523.713203992134,
+      "vat_lam05_base_DE_pct": 56.70788337503453
+    },
+    "2017": {
+      "n_donors": 66,
+      "world_B_usd_m": 40876933.924102046,
+      "DE_share_of_foreign_pct": 54.39532623086299,
+      "DE_share_excl_ROW_pct": 55.298610436134744,
+      "half_L1_O_minus_D_tau10_usd_m": 126921.86722894735,
+      "half_L1_O_minus_S_tau10_usd_m": 59420.30045671584,
+      "vat_lam05_base_cb_usd_m": 32473.668659278424,
+      "vat_lam05_base_DE_pct": 57.96613723835868
+    },
+    "2018": {
+      "n_donors": 66,
+      "world_B_usd_m": 42946633.914304376,
+      "DE_share_of_foreign_pct": 55.35744852438154,
+      "DE_share_excl_ROW_pct": 56.20662672185745,
+      "half_L1_O_minus_D_tau10_usd_m": 134680.73159165628,
+      "half_L1_O_minus_S_tau10_usd_m": 70828.32088247294,
+      "vat_lam05_base_cb_usd_m": 35659.27182384476,
+      "vat_lam05_base_DE_pct": 58.759236466040434
+    },
+    "2019": {
+      "n_donors": 66,
+      "world_B_usd_m": 43436417.48966774,
+      "DE_share_of_foreign_pct": 55.51575766621367,
+      "DE_share_excl_ROW_pct": 56.01405854368059,
+      "half_L1_O_minus_D_tau10_usd_m": 127641.75206975064,
+      "half_L1_O_minus_S_tau10_usd_m": 66141.85754919337,
+      "vat_lam05_base_cb_usd_m": 34587.904667863,
+      "vat_lam05_base_DE_pct": 58.04762515537656
+    },
+    "2020": {
+      "n_donors": 66,
+      "world_B_usd_m": 42313107.82702193,
+      "DE_share_of_foreign_pct": 53.60486270552703,
+      "DE_share_excl_ROW_pct": 54.812095038332345,
+      "half_L1_O_minus_D_tau10_usd_m": 128168.16323275327,
+      "half_L1_O_minus_S_tau10_usd_m": 49242.99267249013,
+      "vat_lam05_base_cb_usd_m": 32263.000169713574,
+      "vat_lam05_base_DE_pct": 56.89788342097651
+    },
+    "2021": {
+      "n_donors": 66,
+      "world_B_usd_m": 48194540.1937488,
+      "DE_share_of_foreign_pct": 54.18550546917239,
+      "DE_share_excl_ROW_pct": 56.29090194659918,
+      "half_L1_O_minus_D_tau10_usd_m": 183006.14879234723,
+      "half_L1_O_minus_S_tau10_usd_m": 77573.3786276748,
+      "vat_lam05_base_cb_usd_m": 40652.70357529944,
+      "vat_lam05_base_DE_pct": 58.21343438149347
+    },
+    "2022": {
+      "n_donors": 66,
+      "world_B_usd_m": 49916214.01443563,
+      "DE_share_of_foreign_pct": 57.09503414660606,
+      "DE_share_excl_ROW_pct": 57.93146216786293,
+      "half_L1_O_minus_D_tau10_usd_m": 193892.91387087514,
+      "half_L1_O_minus_S_tau10_usd_m": 112411.9707029264,
+      "vat_lam05_base_cb_usd_m": 44022.69482439792,
+      "vat_lam05_base_DE_pct": 59.426719520799224
+    }
+  },
+  "scenario_2022_checks": {
+    "S0_baseline_HFCE_basic": {
+      "world_B_usd_m": 49916214.01443563,
+      "vat_lam05_base_cb_usd_m": 44022.69482439791,
+      "vat_lam05_base_DE_pct": 59.426719520799246,
+      "n_donor_losers": 52,
+      "n_donor_gainers": 14,
+      "n_donor_ties": 0
+    },
+    "S1_exempt_excluded_bound": {
+      "world_B_usd_m": 32692960.243517373,
+      "vat_lam05_base_cb_usd_m": 57593.535133860845,
+      "vat_lam05_base_DE_pct": 56.764804021385025,
+      "n_donor_losers": 48,
+      "n_donor_gainers": 18,
+      "n_donor_ties": 0
+    },
+    "S2_reduced_and_partial_exempt": {
+      "world_B_usd_m": 31370299.80514313,
+      "vat_lam05_base_cb_usd_m": 54497.93556812413,
+      "vat_lam05_base_DE_pct": 56.75065990386474,
+      "n_donor_losers": 52,
+      "n_donor_gainers": 14,
+      "n_donor_ties": 0
+    },
+    "S3_VA_plus_TLS_benchmark": {
+      "world_B_usd_m": 51015085.80880035,
+      "vat_lam05_base_cb_usd_m": 44086.26852983045,
+      "vat_lam05_base_DE_pct": 59.24146800226837,
+      "n_donor_losers": 52,
+      "n_donor_gainers": 14,
+      "n_donor_ties": 0
+    },
+    "S4_HFCE_NPISH_GGFC": {
+      "world_B_usd_m": 67205203.3285114,
+      "vat_lam05_base_cb_usd_m": 36154.1601475717,
+      "vat_lam05_base_DE_pct": 63.95040249704853,
+      "n_donor_losers": 53,
+      "n_donor_gainers": 13,
+      "n_donor_ties": 0
+    },
+    "S5_full_final_demand": {
+      "world_B_usd_m": 93808254.73876634,
+      "vat_lam05_base_cb_usd_m": 43000.182512743,
+      "vat_lam05_base_DE_pct": 61.63078737799721,
+      "n_donor_losers": 54,
+      "n_donor_gainers": 12,
+      "n_donor_ties": 0
+    }
+  },
+  "solver_diagnostics_7yr_all_pass": true,
+  "verdict": "PASS_ALL_INDEPENDENT_NPZ_CHECKS"
+}

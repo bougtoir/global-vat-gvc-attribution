@@ -1,0 +1,21 @@
+[
+  {
+    "perturbation": "1. Swap origin (i) and direct-supplier (k) axes in E_{ikj}",
+    "expected_failure": "Third-country analytic check fails because O collapses to S (A gets 0 instead of 33.06% of C)",
+    "observed_O_A_C_buggy": 0.0,
+    "expected_O_A_C_true": 0.3305785123966942,
+    "caught_by_audit": true
+  },
+  {
+    "perturbation": "2. Transpose allocation weight matrix O -> O.T",
+    "expected_failure": "Column-sum unity check (sum_i W_{ij} == 1) fails immediately",
+    "observed_max_col_sum_err": 0.9090909090909091,
+    "caught_by_audit": true
+  },
+  {
+    "perturbation": "3. Silently zero-fill missing VAT donor net change (fillna(0.0))",
+    "expected_failure": "Empirical integrity test asserts non-donor net changes MUST remain NaN",
+    "non_donors_all_nan_after_bug": false,
+    "caught_by_audit": true
+  }
+]

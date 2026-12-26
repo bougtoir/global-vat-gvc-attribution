@@ -1,0 +1,335 @@
+{
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "nominal_unit_warning": "All monetary values are in current nominal USD; price vs quantity effects are not separately identified.",
+  "gate1_5_2022_invariance_max_diff_usd_m": 0.0,
+  "common_balanced_donor_count": 65,
+  "common_balanced_donors": [
+    "ARG",
+    "AUS",
+    "AUT",
+    "BEL",
+    "BGD",
+    "BGR",
+    "BRA",
+    "CAN",
+    "CHE",
+    "CHL",
+    "CHN",
+    "CIV",
+    "CMR",
+    "COD",
+    "COL",
+    "CRI",
+    "CZE",
+    "DEU",
+    "DNK",
+    "EGY",
+    "ESP",
+    "EST",
+    "FIN",
+    "FRA",
+    "GBR",
+    "GRC",
+    "HRV",
+    "HUN",
+    "IDN",
+    "IRL",
+    "ISL",
+    "ISR",
+    "ITA",
+    "JPN",
+    "KAZ",
+    "KHM",
+    "KOR",
+    "LAO",
+    "LTU",
+    "LUX",
+    "LVA",
+    "MAR",
+    "MEX",
+    "MLT",
+    "NGA",
+    "NLD",
+    "NOR",
+    "NZL",
+    "PAK",
+    "PER",
+    "PHL",
+    "POL",
+    "PRT",
+    "ROU",
+    "SEN",
+    "SGP",
+    "SVK",
+    "SVN",
+    "SWE",
+    "THA",
+    "TUN",
+    "TUR",
+    "UKR",
+    "VNM",
+    "ZAF"
+  ],
+  "all_observed_donors_by_year": {
+    "2016": 66,
+    "2017": 66,
+    "2018": 66,
+    "2019": 66,
+    "2020": 66,
+    "2021": 66,
+    "2022": 66
+  },
+  "wb_income_reclassifications": [
+    {
+      "area": "ARG",
+      "start_2016": "UMIC",
+      "end_2022": "UMIC",
+      "start_end_same_interim_shift_only": true,
+      "by_year": {
+        "2016": "UMIC",
+        "2017": "HIC",
+        "2018": "UMIC",
+        "2019": "UMIC",
+        "2020": "UMIC",
+        "2021": "UMIC",
+        "2022": "UMIC"
+      }
+    },
+    {
+      "area": "HRV",
+      "start_2016": "UMIC",
+      "end_2022": "HIC",
+      "start_end_same_interim_shift_only": false,
+      "by_year": {
+        "2016": "UMIC",
+        "2017": "HIC",
+        "2018": "HIC",
+        "2019": "HIC",
+        "2020": "HIC",
+        "2021": "HIC",
+        "2022": "HIC"
+      }
+    },
+    {
+      "area": "IDN",
+      "start_2016": "LMIC",
+      "end_2022": "UMIC",
+      "start_end_same_interim_shift_only": false,
+      "by_year": {
+        "2016": "LMIC",
+        "2017": "LMIC",
+        "2018": "LMIC",
+        "2019": "UMIC",
+        "2020": "LMIC",
+        "2021": "LMIC",
+        "2022": "UMIC"
+      }
+    },
+    {
+      "area": "JOR",
+      "start_2016": "LMIC",
+      "end_2022": "LMIC",
+      "start_end_same_interim_shift_only": true,
+      "by_year": {
+        "2016": "LMIC",
+        "2017": "UMIC",
+        "2018": "UMIC",
+        "2019": "UMIC",
+        "2020": "UMIC",
+        "2021": "UMIC",
+        "2022": "LMIC"
+      }
+    },
+    {
+      "area": "ROU",
+      "start_2016": "UMIC",
+      "end_2022": "HIC",
+      "start_end_same_interim_shift_only": false,
+      "by_year": {
+        "2016": "UMIC",
+        "2017": "UMIC",
+        "2018": "UMIC",
+        "2019": "HIC",
+        "2020": "UMIC",
+        "2021": "HIC",
+        "2022": "HIC"
+      }
+    },
+    {
+      "area": "SEN",
+      "start_2016": "LIC",
+      "end_2022": "LMIC",
+      "start_end_same_interim_shift_only": false,
+      "by_year": {
+        "2016": "LIC",
+        "2017": "LIC",
+        "2018": "LMIC",
+        "2019": "LMIC",
+        "2020": "LMIC",
+        "2021": "LMIC",
+        "2022": "LMIC"
+      }
+    }
+  ],
+  "pre_pandemic_2016_2019_mean": {
+    "world_B_usd_m": 41469654.32440486,
+    "share_DE_of_foreign_pct": 54.71086111833474,
+    "share_D_of_foreign_pct": 42.86587717744419,
+    "share_E_of_foreign_pct": 11.844983940890563,
+    "tau10_half_L1_O_minus_D_usd_m": 126929.8253363203,
+    "tau10_half_L1_O_minus_S_usd_m": 61805.78470439951
+  },
+  "pandemic_post_2020_2022_mean": {
+    "world_B_usd_m": 46807954.01173544,
+    "share_DE_of_foreign_pct": 54.96180077376849,
+    "share_D_of_foreign_pct": 42.746428931521784,
+    "share_E_of_foreign_pct": 12.215371842246707,
+    "tau10_half_L1_O_minus_D_usd_m": 168355.74196532517,
+    "tau10_half_L1_O_minus_S_usd_m": 79742.78066769712
+  },
+  "rank_stability_vs_2022": {
+    "2016": {
+      "spearman_O_minus_D_vs_2022": 0.7389114724480577,
+      "spearman_O_minus_S_vs_2022": 0.8267841011743451,
+      "sign_agreement_O_minus_D_vs_2022_pct": 85.18518518518519
+    },
+    "2017": {
+      "spearman_O_minus_D_vs_2022": 0.7845302619692863,
+      "spearman_O_minus_S_vs_2022": 0.8376016260162601,
+      "sign_agreement_O_minus_D_vs_2022_pct": 90.12345679012346
+    },
+    "2018": {
+      "spearman_O_minus_D_vs_2022": 0.804223125564589,
+      "spearman_O_minus_S_vs_2022": 0.8278681120144534,
+      "sign_agreement_O_minus_D_vs_2022_pct": 90.12345679012346
+    },
+    "2019": {
+      "spearman_O_minus_D_vs_2022": 0.8185411020776874,
+      "spearman_O_minus_S_vs_2022": 0.8551716350496839,
+      "sign_agreement_O_minus_D_vs_2022_pct": 87.65432098765432
+    },
+    "2020": {
+      "spearman_O_minus_D_vs_2022": 0.7751355013550135,
+      "spearman_O_minus_S_vs_2022": 0.859304426377597,
+      "sign_agreement_O_minus_D_vs_2022_pct": 83.9506172839506
+    },
+    "2021": {
+      "spearman_O_minus_D_vs_2022": 0.8710930442637759,
+      "spearman_O_minus_S_vs_2022": 0.9200316169828364,
+      "sign_agreement_O_minus_D_vs_2022_pct": 85.18518518518519
+    },
+    "2022": {
+      "spearman_O_minus_D_vs_2022": 0.9999999999999999,
+      "spearman_O_minus_S_vs_2022": 0.9999999999999999,
+      "sign_agreement_O_minus_D_vs_2022_pct": 100.0
+    }
+  },
+  "year_audits": {
+    "2016": {
+      "n_areas": 81,
+      "n_sectors": 50,
+      "zero_output_violations": 0,
+      "max_abs_row_balance_err": 17.512600000947714,
+      "max_abs_col_balance_err": 5.816699999966659,
+      "rho_A": 0.6651177637762578,
+      "cond_1_est": 10.307765901790406,
+      "adjoint_rel_res": 1.5543122344752192e-15,
+      "forward_max_abs_diff": 1.862645149230957e-09,
+      "gmres_max_abs_diff": 1.2836153473472223e-08,
+      "hfce_world_B_usd_m": 38618631.96954526,
+      "negative_E_entries": 0
+    },
+    "2017": {
+      "n_areas": 81,
+      "n_sectors": 50,
+      "zero_output_violations": 0,
+      "max_abs_row_balance_err": 120.895299999509,
+      "max_abs_col_balance_err": 38.20129999960773,
+      "rho_A": 0.7009244910195174,
+      "cond_1_est": 11.603302615853542,
+      "adjoint_rel_res": 1.2212453270876722e-15,
+      "forward_max_abs_diff": 9.313225746154785e-10,
+      "gmres_max_abs_diff": 1.7510558336653048e-08,
+      "hfce_world_B_usd_m": 40876933.924102046,
+      "negative_E_entries": 0
+    },
+    "2018": {
+      "n_areas": 81,
+      "n_sectors": 50,
+      "zero_output_violations": 0,
+      "max_abs_row_balance_err": 107.98490000003949,
+      "max_abs_col_balance_err": 37.92599999986123,
+      "rho_A": 0.7019762230138403,
+      "cond_1_est": 11.562758390730407,
+      "adjoint_rel_res": 1.5543122344752192e-15,
+      "forward_max_abs_diff": 2.7939677238464355e-09,
+      "gmres_max_abs_diff": 2.9908733267802745e-08,
+      "hfce_world_B_usd_m": 42946633.914304376,
+      "negative_E_entries": 0
+    },
+    "2019": {
+      "n_areas": 81,
+      "n_sectors": 50,
+      "zero_output_violations": 0,
+      "max_abs_row_balance_err": 100.87080000061542,
+      "max_abs_col_balance_err": 33.9345000020694,
+      "rho_A": 0.5904743680993187,
+      "cond_1_est": 8.563345886614053,
+      "adjoint_rel_res": 1.4432899320127035e-15,
+      "forward_max_abs_diff": 9.313225746154785e-10,
+      "gmres_max_abs_diff": 3.632158041000366e-08,
+      "hfce_world_B_usd_m": 43436417.48966774,
+      "negative_E_entries": 0
+    },
+    "2020": {
+      "n_areas": 81,
+      "n_sectors": 50,
+      "zero_output_violations": 0,
+      "max_abs_row_balance_err": 459.27969999983907,
+      "max_abs_col_balance_err": 146.3979000018444,
+      "rho_A": 0.5964060644687867,
+      "cond_1_est": 9.212451913107856,
+      "adjoint_rel_res": 1.2212453270876722e-15,
+      "forward_max_abs_diff": 2.7939677238464355e-09,
+      "gmres_max_abs_diff": 3.996683517470956e-08,
+      "hfce_world_B_usd_m": 42313107.82702193,
+      "negative_E_entries": 0
+    },
+    "2021": {
+      "n_areas": 81,
+      "n_sectors": 50,
+      "zero_output_violations": 0,
+      "max_abs_row_balance_err": 8.721600000280887,
+      "max_abs_col_balance_err": 3.3677000016905367,
+      "rho_A": 0.5909625766202387,
+      "cond_1_est": 9.262199605825232,
+      "adjoint_rel_res": 1.2212453270876722e-15,
+      "forward_max_abs_diff": 1.862645149230957e-09,
+      "gmres_max_abs_diff": 2.0661445887526497e-08,
+      "hfce_world_B_usd_m": 48194540.1937488,
+      "negative_E_entries": 0
+    },
+    "2022": {
+      "n_areas": 81,
+      "n_sectors": 50,
+      "zero_output_violations": 0,
+      "max_abs_row_balance_err": 238.60580000001937,
+      "max_abs_col_balance_err": 82.03199999779463,
+      "rho_A": 0.5947016446847545,
+      "cond_1_est": 8.795769457882384,
+      "adjoint_rel_res": 1.5543122344752192e-15,
+      "forward_max_abs_diff": 1.862645149230957e-09,
+      "gmres_max_abs_diff": 4.508638085098937e-08,
+      "hfce_world_B_usd_m": 49916214.01443563,
+      "negative_E_entries": 0
+    }
+  }
+}

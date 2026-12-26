@@ -1,0 +1,7 @@
+# Gate 1.5 Semantic Code Audit
+
+- **`src/allocations.py::decompose_five_sets`**: Verified 5 mutually exclusive masks (`A: i=k=j`, `B: i=j!=k`, `C: i=k!=j`, `D: i!=j & k=j`, `E: i!=j & i!=k & k!=j`) with hard runtime assertion `mask_A + mask_B + mask_C + mask_D + mask_E == 1` everywhere. Confirmed `ROW` split (`all_areas == excl_ROW + involving_ROW`) and three explicit denominators (`B_j`, `C+D+E`, `B+C+E`).
+- **`src/allocations.py::decompose_vat_pool_five_sets`**: Verified `T[i,k,j] = lam * R_j * E[i,k,j] / B_j` on donor mask only; parenthesized boolean masks for symmetric participant eligibility (`mask_E & elig_sym & (~non_part_k)`); zero silent imputation for non-donors.
+- **`scripts/gate1_1_provenance_and_gate0_check.py`**: Verified removal of `UNIT_MULT=9` fallback; added `validate_oecd_rev_sdmx()` checking all SDMX dimension invariants and duplicate `REF_AREA`; added fail-closed `verify_source_lock()` against `outputs/SOURCE_LOCK.json` (15 files); separated `retrieved_utc` and `verified_utc`; aligned `excluded_from_git_and_zip` with `.gitignore` and ZIP contents.
+- **`scripts/run_gate1_2_mrio.py`**: Added fail-closed solver assertions (`rho_est < 1`, `cond_1 < 1e4`, `adjoint_rel_residual < 1e-11`, `forward_rel_diff < 1e-11`, `gmres_diff < 1e-3`, `neg_E == 0`) separate from source ICIO statistical rounding imbalance.
+- **`scripts/build_gate1_4_reports.py`**: Refactored to zero hardcoded empirical numbers; verified by `scripts/run_hardcode_audit.py`.

@@ -1,0 +1,178 @@
+{
+  "lock_schema": "gate2_source_lock_v1",
+  "generated_utc": "2026-12-15T15:49:07.631765+00:00",
+  "note": "Gate 2 multi-year (2016-2022) source lock. Preserves frozen Gate 1.5 SOURCE_LOCK.json untouched.",
+  "files": [
+    {
+      "file": "data/raw/2016_SML.csv",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/inter-country-input-output-tables/2016-2022_SML.zip",
+      "extraction_command": "unzip -n data/raw/2016-2022_SML.zip 2016_SML.csv -d data/raw/",
+      "license": "OECD Terms and Conditions (non-redistributed raw; local persisted copy)",
+      "size_bytes": 86745061,
+      "sha256": "de91a560b3f4b1c75ab18846da13418d663844b465724691598a4e39bf5a09c2",
+      "retrieved_utc": "2026-12-15T15:46:09.100515+00:00",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/2017_SML.csv",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/inter-country-input-output-tables/2016-2022_SML.zip",
+      "extraction_command": "unzip -n data/raw/2016-2022_SML.zip 2017_SML.csv -d data/raw/",
+      "license": "OECD Terms and Conditions (non-redistributed raw; local persisted copy)",
+      "size_bytes": 87440646,
+      "sha256": "07a07dc53f1302a35c984f2801a98899ea3e73c9704e8350cbb36587200a4b19",
+      "retrieved_utc": "2026-12-15T15:46:09.648512+00:00",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/2018_SML.csv",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/inter-country-input-output-tables/2016-2022_SML.zip",
+      "extraction_command": "unzip -n data/raw/2016-2022_SML.zip 2018_SML.csv -d data/raw/",
+      "license": "OECD Terms and Conditions (non-redistributed raw; local persisted copy)",
+      "size_bytes": 87878366,
+      "sha256": "3d14b8d34c5cc036fd2eb91fc44edce97c904ea8657cc273a162de84153ae23b",
+      "retrieved_utc": "2026-12-15T15:46:10.212508+00:00",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/2019_SML.csv",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/inter-country-input-output-tables/2016-2022_SML.zip",
+      "extraction_command": "unzip -n data/raw/2016-2022_SML.zip 2019_SML.csv -d data/raw/",
+      "license": "OECD Terms and Conditions (non-redistributed raw; local persisted copy)",
+      "size_bytes": 88008102,
+      "sha256": "85bd13fd8c2385c41d239d2ddc973ced1caa87c59c2b90b7bed3ff97048043d8",
+      "retrieved_utc": "2026-12-15T15:46:10.777505+00:00",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/2020_SML.csv",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/inter-country-input-output-tables/2016-2022_SML.zip",
+      "extraction_command": "unzip -n data/raw/2016-2022_SML.zip 2020_SML.csv -d data/raw/",
+      "license": "OECD Terms and Conditions (non-redistributed raw; local persisted copy)",
+      "size_bytes": 87356600,
+      "sha256": "92955212d9c8942112b7cc9b9251e55dd841e5a607376580a20d37fc54eb20a9",
+      "retrieved_utc": "2026-12-15T15:46:11.313502+00:00",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/2021_SML.csv",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/inter-country-input-output-tables/2016-2022_SML.zip",
+      "extraction_command": "unzip -n data/raw/2016-2022_SML.zip 2021_SML.csv -d data/raw/",
+      "license": "OECD Terms and Conditions (non-redistributed raw; local persisted copy)",
+      "size_bytes": 88793390,
+      "sha256": "9a5c161ff1625e841c5901218adcdba0a81b3ee5872c2180ba2cbbabfcba4694",
+      "retrieved_utc": "2026-12-15T15:46:12.003498+00:00",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/2016-2022_SML.zip",
+      "description": "OECD ICIO 2025 edition (regular, SML), 2016-2022",
+      "source_url": "https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/2016-2022_SML.zip",
+      "retrieved_utc": "2026-12-15T14:48:20.078493+00:00",
+      "size_bytes": 166241019,
+      "sha256": "46db55c45747e26dde5c1716d072b2aa74ace362a4424491ac646d2ab175befb",
+      "unit_currency": "USD million, current basic prices",
+      "license_redistribution": "OECD Terms and Conditions (excluded from Git/ZIP; local persistent storage)",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/2022_SML.csv",
+      "description": "OECD ICIO 2025 edition (regular, SML), year 2022",
+      "source_url": "Extracted from 2016-2022_SML.zip (OECD ICIO 2025 regular)",
+      "retrieved_utc": "2026-12-15T14:48:20.078493+00:00",
+      "size_bytes": 90120552,
+      "sha256": "fbab8fd2727bda9fd8c6cfee8227816db82d33bef6aa4b90194ca5dcbc5ad14b",
+      "unit_currency": "USD million, current basic prices",
+      "license_redistribution": "OECD Terms and Conditions (excluded from Git/ZIP; extracted original CSV)",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/ReadMe_ICIO2025_small.xlsx",
+      "description": "OECD ICIO 2025 edition ReadMe & concordances",
+      "source_url": "https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2025/ReadMe_ICIO_small.xlsx",
+      "retrieved_utc": "2026-12-15T14:48:20.078493+00:00",
+      "size_bytes": 328422,
+      "sha256": "dec015b4d89190607fac90710352c9076d0c58ddfcdf6abf1fb6703d6cfca1ba",
+      "unit_currency": "Metadata",
+      "license_redistribution": "OECD Terms and Conditions (excluded from Git/ZIP under data/raw/)",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/ReadMe_ICIO2026_small.xlsx",
+      "description": "OECD ICIO 2026 edition ReadMe (comparison only; not mixed)",
+      "source_url": "https://webfs-sti.oecd.org/files/STI-PIE/ICIO/2026/ReadMe_ICIO_small.xlsx",
+      "retrieved_utc": "2026-12-15T14:48:20.078493+00:00",
+      "size_bytes": 324512,
+      "sha256": "2808e636bcf94390f379e4d55db954aaf900d6231dac76814d5e715614e8608f",
+      "unit_currency": "Metadata",
+      "license_redistribution": "OECD Terms and Conditions (excluded from Git/ZIP under data/raw/)",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/OGHIST.xlsx",
+      "description": "World Bank Historical Income Classification (Country Analytical History, 2022 column)",
+      "source_url": "https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0090754/OGHIST.xlsx",
+      "retrieved_utc": "2026-12-15T14:48:20.078493+00:00",
+      "size_bytes": 116890,
+      "sha256": "17eb9e67b2eaf7d489ceb303f39f53697ce5b6238ed13c0b11c0846c33024d7b",
+      "unit_currency": "Categorical (L/LM/UM/H)",
+      "license_redistribution": "World Bank Open Data (excluded from Git/ZIP under data/raw/)",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/oecd_rev_global_5111_s13_usd_2016_2022.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_GLOBAL@DF_RSGLOBAL/.TAX_REV.S13.T_5111._T.USD.A?startPeriod=2016&endPeriod=2022&format=csvfilewithlabels",
+      "status": "DOWNLOADED_NEW",
+      "size_bytes": 311016,
+      "sha256": "4962cd8b9beddfaaa7f450a7f33de756495a75e281358e9ba8b38828a91cf1cf",
+      "http_headers": {
+        "Accept": null,
+        "Content-Type": "application/vnd.sdmx.data+csv; version=2; labels=name; charset=utf-8"
+      },
+      "retrieved_utc": "2026-12-15T15:46:48.384380+00:00",
+      "license": "OECD Terms and Conditions (public SDMX API)",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/oecd_rev_global_5111_s13_pctgdp_2016_2022.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_GLOBAL@DF_RSGLOBAL/.TAX_REV.S13.T_5111._T.PT_B1GQ.A?startPeriod=2016&endPeriod=2022&format=csvfilewithlabels",
+      "status": "DOWNLOADED_NEW",
+      "size_bytes": 320333,
+      "sha256": "6553bff603a6d4cf0252b5b48ce7dfdda0bfaf08d8fe078e999b29655d2775f0",
+      "http_headers": {
+        "Accept": null,
+        "Content-Type": "application/vnd.sdmx.data+csv; labels=name; charset=utf-8; version=2"
+      },
+      "retrieved_utc": "2026-12-15T15:46:49.450571+00:00",
+      "license": "OECD Terms and Conditions (public SDMX API)",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/wdi_gdp_2016_2022.json",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?date=2016:2022&format=json&per_page=20000",
+      "status": "DOWNLOADED_NEW",
+      "size_bytes": 394318,
+      "sha256": "97f35775c72852c04fb4eb40bcc60efc2e78ba786e20af5f55b7acafea55a4eb",
+      "http_headers": {
+        "Accept": null,
+        "Content-Type": "application/json;charset=utf-8"
+      },
+      "retrieved_utc": "2026-12-15T15:48:14.005154+00:00",
+      "license": "CC BY 4.0 (World Bank WDI)",
+      "excluded_from_git_and_zip": true
+    },
+    {
+      "file": "data/raw/wdi_pop_2016_2022.json",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2016:2022&format=json&per_page=20000",
+      "status": "DOWNLOADED_NEW",
+      "size_bytes": 374659,
+      "sha256": "ebac0d72b085b941cc2e37d8c4cc2cdae8f9e30ca4a327e7152c8aac248d7346",
+      "http_headers": {
+        "Accept": null,
+        "Content-Type": "application/json;charset=utf-8"
+      },
+      "retrieved_utc": "2026-12-15T15:49:07.617140+00:00",
+      "license": "CC BY 4.0 (World Bank WDI)",
+      "excluded_from_git_and_zip": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+database,individual_economies,individual_LICs_2022,years,sectors,access_license,reproducibility_in_vm,verdict_for_global_LIC_claims
+OECD ICIO 2025 (regular),80,1,1995-2022,50,Open public download (OECD Terms; non-redistributed raw),VERIFIED_FULL_REPRODUCED,NO_GO_FOR_LIC_GENERALIZATION (COD only); PRIMARY_FOR_GLOBAL_GVC
+OECD ICIO 2026 (ReadMe verified),83,1,Edition 2026 (ZIPs returned HTTP 403 on webfs-sti.oecd.org),50,"OECD Terms; ReadMe public, CSV ZIPs not yet accessible via direct endpoint",README_CROSSWALK_VERIFIED_DATA_ZIP_403,"NO_GO (adds KEN[LMIC], MUS[UMIC], ZMB[LMIC] + 12 regional residuals; still 1 LIC = COD)"
+Eora26 / Eora2,189,24,1990-2022 (Eora26),26,Registration / paid or academic license required (worldmrio.com); cannot redistribute,NOT_ACCESSIBLE_WITHOUT_LICENSE_CREDENTIALS,DEFERRED_PENDING_AUTHOR_LICENSE (heavy balancing uncertainty for small LICs)
+EU FIGARO (Eurostat),45,0,2010-2023,64,Open public download (Eurostat),OPEN_BUT_ZERO_LICS,NO_GO (EU27 + 18 major partners + ROW; 0 LICs)
+EXIOBASE 3,44,0,1995-2022,163,CC BY-SA 4.0 (Zenodo),OPEN_BUT_ZERO_LICS,NO_GO (44 countries + 5 RoW regions; 0 LICs)
+ADB-MRIO,72,0,2000-2023,35,Open public download (Asian Development Bank),OPEN_ASIA_FOCUS_NO_AFRICA_LICS,NO_GO (Asia-Pacific focus; lacks Sub-Saharan LICs)
+UN Comtrade (bilateral trade alone),190,26,Annual,0,Open API (rate-limited),NOT_AN_MRIO_PROHIBITED,"PROHIBITED_ALONE (gross goods trade only; no services, no domestic I-O, no value-added Leontief inverse)"

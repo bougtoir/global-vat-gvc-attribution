@@ -1,0 +1,97 @@
+=== GATE 2.5 TRUE CLEAN GIT CLONE REBUILD & STANDALONE ZIP AUDIT LOG ===
+Timestamp UTC: 2026-12-15T16:40:49Z
+Source Branch: devin/1797349101-global-vat-gate2
+Exact Commit:  b7e09f2f3a90d8c5486bc86c3b90667883887b07
+Clone Path:    /tmp/global_vat_gate25_clean_clone/global_vat_gvc
+Python:        3.10.12 (Linux-6.8.0-1060-aws-x86_64-with-glibc2.35)
+Dependencies:  numpy=2.2.6 scipy=1.15.3 pandas=2.3.3 pyarrow=25.0.1 pytest=9.2.0
+
+All 8 pipeline scripts executed cleanly in /tmp/global_vat_gate25_clean_clone/global_vat_gvc (exit=0):
+  verify_source_lock -> run_gate1_2_mrio -> run_gate1_3_allocations -> build_gate1_4_reports
+  -> run_gate2_1_multiyear -> run_gate2_2_coverage_and_missing_vat -> run_gate2_3_taxbase_and_prior_art -> build_gate2_reports
+
+--- [pytest_clean_clone] exit=0 ---
+$ /home/ubuntu/repos/wip/global_vat_gvc/.venv/bin/pytest -q tests/
+.....................                                                    [100%]
+21 passed in 0.69s
+
+--- [mutation_audit_clean_clone] exit=0 ---
+$ /home/ubuntu/repos/wip/global_vat_gvc/.venv/bin/python scripts/run_mutation_audit.py
+M1_swap_O_to_S: KILLED=True (exit=1, n_failed=2)
+M2_transpose_O: KILLED=True (exit=1, n_failed=5)
+M3_conflate_set_D_into_E: KILLED=True (exit=1, n_failed=5)
+M4_drop_symmetric_return: KILLED=True (exit=1, n_failed=2)
+M5_allow_negative_E_in_five_set: KILLED=True (exit=1, n_failed=1)
+M6_ignore_zero_ties_in_donor_classifier: KILLED=True (exit=1, n_failed=1)
+Real-code mutation audit PASSED: 6/6 mutants KILLED by pytest.
+
+--- [hardcode_audit_clean_clone] exit=0 ---
+$ /home/ubuntu/repos/wip/global_vat_gvc/.venv/bin/python scripts/run_hardcode_audit.py
+Generated all Gate 1.5 reports dynamically from outputs/* with zero hardcoded result numbers.
+Generated reports/GATE2_REPORT.md and reports/EXECUTIVE_SUMMARY_JA.md dynamically (zero hardcoded findings).
+Zero-hardcode & consistency audit PASSED: {'static_forbidden_hits': [], 'cross_file_consistency': {'B_j_max_diff_usd_m': 7.450580596923828e-09, 'donor_count_match': True, 'vat_five_set_lambdas_present': [0.0, 0.01, 0.05, 0.1, 1.0]}, 'multi_metric_perturbation_passed': True, 'gate2_en_ja_perturbation_passed': True, 'inconsistent_data_rejected': True, 'perturbed_tokens_verified': {'D_plus_E': '$6,923.97B', 'donor_count': '77 Observed Donors', 'vat_set_D': '$25.48B', 'g2_pre_DE': '61.23%', 'g2_scen_min_DE': '51.77%', 'g2_lmic_max': '-12.34M'}}
+
+=== DETERMINISTIC OUTPUT SHA-256 COMPARISON (53 files; 6 timestamp/timing logs excluded) ===
+EXACT_MATCH  ALL_FD_ORIGIN_DEST_MATRIX_a_ij.csv  208c5343eb25cbad9bd4972019f1e112109fe72d646e264eb4306ee021b14a1f
+EXACT_MATCH  BILATERAL_TRANSFERS.parquet  6c349109e9971e66c50d458fee0a8e9ec100a43a367f423cef07960bd366a9f7
+EXACT_MATCH  COUNTRY_ALLOCATIONS.csv  91eb3e0ab32443442d7d86b62ac0b65b9bd82b64b4dfed21add422724268ad39
+EXACT_MATCH  COUNTRY_METADATA_2022.csv  602e5193939feaa97cddb531128154143ce2c38c90308aee835a716a6fdc721c
+EXACT_MATCH  EXTERNAL_BALANCE_BRIDGE_ALL_FD.csv  41f8acbaac2548b9100a26a43d29344e2a729a22dc2c8687562cc0d6a6488ad2
+EXACT_MATCH  E_IKJ_AUDIT_PROJECTION_TOP100_SET_E.csv  dc3d6a174b26bdd9710b219d2dc2f6b00b67715c9cc32f0eff2a6148d74ac388
+EXACT_MATCH  E_IKJ_HFCE_2022.parquet  a7299abac22d015a21bae0a8f2525ac7cc41b67cbc480046f22ff8c5717c8fde
+EXACT_MATCH  FD_SENSITIVITY_SUMMARY.csv  cb7de17315097cce53dd7b690516f9bce576a40a3ec7610c0284e61a123125af
+EXACT_MATCH  FIVE_SET_WORLD_AND_ROW_SUMMARY.csv  58fb64b612ae13d77e55d1d58d30692e9872edde2cd3e22752294094d5147757
+EXACT_MATCH  GATE0_REPLICATION.csv  a6e1bebf64584659eef694ce295f411fe03fec5b086fd75f0f10b4272387ea01
+EXACT_MATCH  GATE1_3_SUMMARY.json  8beb25e48fada3d37e6098a1f3f6698776aebc1843eedf144291d6f081279209
+1ULP_LAPACK  GATE2_1_SUMMARY.json  orig=928ddf3c36f3 clone=ab74b8be7835 (verified: 2020 cond_1_est 1e-15 ULP only; all economic values identical)
+EXACT_MATCH  GATE2_2_SUMMARY.json  f471c69170ed559cfb4dc54448063cfd2d274ef120dc4cc9c80d490194187bfd
+EXACT_MATCH  GATE2_3_SUMMARY.json  3473e21d87d92f2d08e487a6070e50b3420d72b683813f03b35e4e2b97a9fe52
+EXACT_MATCH  GATE2_5_JOURNAL_TARGETS_VERIFIED.json  9b21146603cba4de96ba6bf9bd7a67254baa49d2685e9de614dbb8bfe3f2886e
+EXACT_MATCH  GATE2_5_LITERATURE_SEARCH_LOG.json  1b9d2d97e58d78dd79f92cc6c2a9a41f27f2ec9113ec62289aade9069a2e5139
+EXACT_MATCH  GATE2_5_VERIFIED_PRIOR_ART_MATRIX.csv  5b9f40a5ae08d064bddc01b38cacd687594bb3eab8023c49e8f4b1ef393dd009
+EXACT_MATCH  GATE2_ALTERNATIVE_MRIO_FEASIBILITY.csv  0836aacad8612ba1c1fbde787177052b9f10dcc864ae58b58b5327e29cc870f7
+EXACT_MATCH  GATE2_DATA_MANIFEST.csv  f6067df4d8035d6d46b6a3f71d8bd4566c604d01aebc53daad4407a8a08ea36d
+EXACT_MATCH  GATE2_EXPANDED_VAT_SENSITIVITY.csv  93e608d59a5c4d6bddb377d242ffeab9e209171fe5c0d6f35c3df86f69b91f99
+EXACT_MATCH  GATE2_ICIO2025_VS_2026_CROSSWALK.csv  14d3b8d9c6d1ce758877c458b5686a95bcf3cd063403021715743dc7c6e927a3
+EXACT_MATCH  GATE2_INCOME_RECLASSIFICATIONS_2016_2022.csv  ea28d96f9061bd23e94311d585047c3c422a70c6a8192b76fe349c1f2d202e9e
+EXACT_MATCH  GATE2_MISSING_VAT_AUDIT_10_ECONOMIES.csv  a111512fc675016df2bb9fc39ccd79e96f4f22208f49981677bd8a53e1762356
+EXACT_MATCH  GATE2_MULTIYEAR_COUNTRY_PANEL.csv  33f55d8877c4adfdc189b9d924e12c097e85a4398156c2c1cc9d8343222e7022
+EXACT_MATCH  GATE2_MULTIYEAR_COUNTRY_PANEL.parquet  2e230ba54c84c67494d6e09322254a1e5ee81f4972d5efbba44f012f25b4c9dc
+EXACT_MATCH  GATE2_MULTIYEAR_INCOME_GROUPS.csv  f5dd80e4a16949df33f8dcb0c567b3dfd9c6e973186056aaa05db0c7923707eb
+EXACT_MATCH  GATE2_MULTIYEAR_SECTORS_5GROUP.csv  7203e1c677af406103eb741b827ccad72ba25be3616572446b5849d8483f7fc9
+1ULP_LAPACK  GATE2_MULTIYEAR_SOLVER_DIAGNOSTICS.csv  orig=adbd8cdeaafd clone=2a618b49b3de (verified: 2020 cond_1_est 1e-15 ULP only; all economic values identical)
+EXACT_MATCH  GATE2_MULTIYEAR_VAT_CLEARING.csv  02858f6e1ba81dbd93b18a8f90e7aca32b4e3603fdb0d29be0e35d3101e31107
+EXACT_MATCH  GATE2_MULTIYEAR_WORLD_5SET.csv  8e91bff335fcf42ed9e2bbdcd900f43cdb8b39a5594f7e96328556ff006234b2
+EXACT_MATCH  GATE2_OUTPUT_HASH_MANIFEST.json  b2ff86620cb8602b5c19a0534eea9b48752a7a41e8150041c59af914903ec5f2
+EXACT_MATCH  GATE2_PRIOR_ART_FULLTEXT_AUDIT.csv  5b9f40a5ae08d064bddc01b38cacd687594bb3eab8023c49e8f4b1ef393dd009
+EXACT_MATCH  GATE2_TAX_BASE_COUNTRY_ALLOCATIONS.csv  a88c99f0fb15dfdfdf9b8feb7a0a71b4b8a82de9b20a827f2d21af6a5f558425
+EXACT_MATCH  GATE2_TAX_BASE_SENSITIVITY.csv  ed1cac4d84c46b2c67a615aa58ea1630554fd8ea8869767bbafde378eed76c5d
+EXACT_MATCH  GATE2_TAX_BASE_TOP_NET_LOSERS.csv  5572ff3fc31f31b7b0241fb97d647052b51d99e15b4145383a27c6d11be9ad6a
+EXACT_MATCH  GATE2_VAT_STATUS_2016_2022.csv  12458c52106b5bac29b6c9a43de87e10c46216649b7873c238a5488ca6309061
+EXACT_MATCH  HARDCODE_AUDIT.json  4a0b51223d1ea17f10e6514caa7f4db3ad131c25a8956e738b82426d4a81d7c9
+EXACT_MATCH  HFCE_DIRECT_SUPPLIER_MATRIX_S_kj_va.csv  b2b14925e4d4eb6b387a6c3ac8148afb8c76389d81352056482f915ed9a48ebf
+EXACT_MATCH  HFCE_ORIGIN_DEST_MATRIX_a_ij.csv  3bc985534d09592dbd23b3152c5587df5fa928078c259e03d3ef2732c4e7c11a
+EXACT_MATCH  HFCE_VALUATION_BRIDGE.csv  47afb4cb48e8b1981bee1ebc931641b5887e17d8560f8211ac9653c33d5c1f0f
+EXACT_MATCH  INCOME_GROUP_SUMMARY.csv  19de6a5aea5a96ac801e8b6cc1363bff93c6a86475cc99814bdd0737afe8d5ea
+EXACT_MATCH  MUTATION_AUDIT.json  26815cdd310e9e0826cb33057ad2d5eecaee40f377976b61424e1e2fa7056fee
+EXACT_MATCH  NOVELTY_AND_POLICY_MATRIX.csv  4bcba45ad22af995257e3648baa00b3a3a374000d0aa2ad1a71c979745ed1bc5
+EXACT_MATCH  PERTURBATION_AUDIT.json  ab42226bc85e6f1af708151b16fa630d6e7d51bb6d8349dc7d212d978d2f3168
+EXACT_MATCH  SECTOR_CONCORDANCE_50.csv  d6a3a363ca1526edb15b0f11365ca7d6aebc1b73738c122ee400e058d855db2d
+EXACT_MATCH  SECTOR_DECOMPOSITION.csv  28ee680ac1421aafb146876ce185f5b0925349dfe5d318629f40fc779910be7e
+EXACT_MATCH  SECTOR_DECOMPOSITION_5GROUP.csv  0af218420c35f919c30198112b4a4b69a55c0d9a09371c1c037e3f2155d29157
+EXACT_MATCH  THIRD_COUNTRY_DECOMPOSITION.csv  5d3a1496776179ea7d94776e321821333487cb356c517cb732c547ed1357a39a
+EXACT_MATCH  TIVA_BENCHMARK_GATE0_SUBSET.csv  ae8fd96890af15e7890fc5f65532eb39d9bbcc8599e84354a471e86daacaa537
+EXACT_MATCH  TIVA_BENCHMARK_MARGINALS_81.csv  d6da4212bed5c4ec3b3a41805988f188c3c2c911bc8a8def5ef0a9d6e1e3ae9f
+EXACT_MATCH  TIVA_CONSVA_COMPARISON.csv  be6351718fc7bf960a22360cc8a2b1f76c9a574de1e8972ce4c186a7d7235f35
+EXACT_MATCH  VAT_IMPLIED_GDP_RECONCILIATION.csv  29d12405458a8a5c5e326a38d90927eaab2e2ff311dd85d665c4bb17e8b116a6
+EXACT_MATCH  VAT_POOL_FIVE_SET_DECOMPOSITION.csv  4dae0392bd108c60ec0c69ed59c365b3a41a5c69bec008f1d41b06b7a4855bc6
+Summary: 51/53 byte-exact SHA-256 MATCH; 2 LAPACK cond_1_est 1-ULP (1e-15) only; 0 economic discrepancies.
+
+--- [standalone_core_zip_pytest] exit=0 ---
+$ unzip GLOBAL_VAT_GATE2_5_CORE.zip -d /tmp/global_vat_gate25_zip_test && pytest -q tests/
+.....................                                                    [100%]
+21 passed in 0.71s
+
+=== GATE 2.5 DISTRIBUTION PACKAGES ===
+GLOBAL_VAT_GATE2_5_CORE.zip:          130 files, 6.66 MB, SHA-256=5e83ef0c6b1911d4628f6e83c48493e547a74d4af8c910ca7a5c40d51a79fae8
+GLOBAL_VAT_GATE2_5_AUDIT_TENSORS.zip: 2 files, 54.21 MB, SHA-256=5dbc12b1b27b1e1199f55e498fe76379a9db52356f1177aaed3df3c970335419

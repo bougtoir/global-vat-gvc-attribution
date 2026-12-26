@@ -1,0 +1,38 @@
+{
+  "icio_2025_individual_economies": 80,
+  "icio_2026_individual_economies": 83,
+  "icio_2026_regional_residuals": 13,
+  "icio_2025_individual_LICs": [
+    "COD"
+  ],
+  "icio_2026_individual_LICs": [
+    "COD"
+  ],
+  "icio_2026_new_individual_economies": [
+    {
+      "area_code": "KEN",
+      "area_name": "Kenya",
+      "wb_income_2022": "LMIC"
+    },
+    {
+      "area_code": "MUS",
+      "area_name": "Mauritius",
+      "wb_income_2022": "UMIC"
+    },
+    {
+      "area_code": "ZMB",
+      "area_name": "Zambia",
+      "wb_income_2022": "LMIC"
+    }
+  ],
+  "icio_2026_data_zip_probe": "HTTP 403 on webfs-sti.oecd.org/files/STI-PIE/ICIO/2026/*_SML.zip; ReadMe_ICIO2026_small.xlsx verified locally.",
+  "global_lic_claim_verdict": "NO_GO_FOR_GLOBAL_LIC_CLAIMS (narrow scope preserved: LIC=COD only in ICIO 2025 & 2026; Eora2 requires separate license).",
+  "missing_10_vat_audit": {
+    "verified_official_additions": 1,
+    "cyp_eurostat_2022_usd_m": 2849.1020999999996,
+    "cyp_raw_sha256": "c01d06bb95d7c2d4e763e1a4425d999511316388989236bb84a81f3c4373a48c",
+    "fx_raw_sha256": "9409d87a846fa1bdfaff84ddb3db006570a9ecf69904d444e15387eb3a58ea78",
+    "remaining_unverified_count": 9,
+    "primary_pool_untouched": true
+  }
+}

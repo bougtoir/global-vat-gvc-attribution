@@ -1,0 +1,66 @@
+[
+  {
+    "mutant_id": "M1_swap_O_to_S",
+    "description": "Mutate src/allocations.py: O_num = E.sum(axis=1) -> E.sum(axis=0) (conflates O with S)",
+    "pytest_exit_code": 1,
+    "killed": true,
+    "failing_tests": [
+      "FAILED tests/test_mrio_and_allocations.py::test_pure_third_country_chain_A_to_B_to_C_and_two_area_A_to_C",
+      "FAILED tests/test_mrio_and_allocations.py::test_five_set_row_separation_and_vat_pool_application"
+    ]
+  },
+  {
+    "mutant_id": "M2_transpose_O",
+    "description": "Mutate src/allocations.py: transpose O weight matrix (O = (O_num / B_j[np.newaxis, :]).T)",
+    "pytest_exit_code": 1,
+    "killed": true,
+    "failing_tests": [
+      "FAILED tests/test_mrio_and_allocations.py::test_pure_third_country_chain_A_to_B_to_C_and_two_area_A_to_C",
+      "FAILED tests/test_mrio_and_allocations.py::test_five_set_row_separation_and_vat_pool_application",
+      "FAILED tests/test_mrio_and_allocations.py::test_unit_scaling_invariance_of_weights",
+      "FAILED tests/test_mrio_and_allocations.py::test_zero_demand_sector_and_no_vat_country",
+      "FAILED tests/test_mrio_and_allocations.py::test_fail_closed_thresholds_and_malformed_inputs"
+    ]
+  },
+  {
+    "mutant_id": "M3_conflate_set_D_into_E",
+    "description": "Mutate src/allocations.py: mask_E drops (kk != jj), misclassifying 2-area Set D as 3-area Set E",
+    "pytest_exit_code": 1,
+    "killed": true,
+    "failing_tests": [
+      "FAILED tests/test_mrio_and_allocations.py::test_no_cross_country_trade_three_countries",
+      "FAILED tests/test_mrio_and_allocations.py::test_pure_third_country_chain_A_to_B_to_C_and_two_area_A_to_C",
+      "FAILED tests/test_mrio_and_allocations.py::test_returning_domestic_va_j_to_k_to_j",
+      "FAILED tests/test_mrio_and_allocations.py::test_five_set_row_separation_and_vat_pool_application",
+      "FAILED tests/test_mrio_and_allocations.py::test_five_set_strict_contract_component_api_and_zero_ties"
+    ]
+  },
+  {
+    "mutant_id": "M4_drop_symmetric_return",
+    "description": "Mutate src/allocations.py: drop O_sym[j, j] += returned_share (breaks symmetric budget conservation)",
+    "pytest_exit_code": 1,
+    "killed": true,
+    "failing_tests": [
+      "FAILED tests/test_mrio_and_allocations.py::test_five_set_row_separation_and_vat_pool_application",
+      "FAILED tests/test_mrio_and_allocations.py::test_zero_demand_sector_and_no_vat_country"
+    ]
+  },
+  {
+    "mutant_id": "M5_allow_negative_E_in_five_set",
+    "description": "Mutate src/allocations.py: disable negative-entry check in decompose_five_sets",
+    "pytest_exit_code": 1,
+    "killed": true,
+    "failing_tests": [
+      "FAILED tests/test_mrio_and_allocations.py::test_five_set_strict_contract_component_api_and_zero_ties"
+    ]
+  },
+  {
+    "mutant_id": "M6_ignore_zero_ties_in_donor_classifier",
+    "description": "Mutate src/allocations.py: conflate zero ties into gainers (d_vals >= -tol)",
+    "pytest_exit_code": 1,
+    "killed": true,
+    "failing_tests": [
+      "FAILED tests/test_mrio_and_allocations.py::test_five_set_strict_contract_component_api_and_zero_ties"
+    ]
+  }
+]

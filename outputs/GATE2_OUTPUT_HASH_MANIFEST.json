@@ -1,0 +1,230 @@
+{
+  "outputs/ALL_FD_ORIGIN_DEST_MATRIX_a_ij.csv": {
+    "size_bytes": 121323,
+    "sha256": "208c5343eb25cbad9bd4972019f1e112109fe72d646e264eb4306ee021b14a1f"
+  },
+  "outputs/BILATERAL_TRANSFERS.parquet": {
+    "size_bytes": 362660,
+    "sha256": "6c349109e9971e66c50d458fee0a8e9ec100a43a367f423cef07960bd366a9f7"
+  },
+  "outputs/COUNTRY_ALLOCATIONS.csv": {
+    "size_bytes": 55252,
+    "sha256": "91eb3e0ab32443442d7d86b62ac0b65b9bd82b64b4dfed21add422724268ad39"
+  },
+  "outputs/COUNTRY_METADATA_2022.csv": {
+    "size_bytes": 11953,
+    "sha256": "602e5193939feaa97cddb531128154143ce2c38c90308aee835a716a6fdc721c"
+  },
+  "outputs/DATA_MANIFEST.csv": {
+    "size_bytes": 7902,
+    "sha256": "c15c2bfc20efc7f8b82a569851abac94fddbab2be8e02ce16c4cd5eb281aa3fe"
+  },
+  "outputs/DATA_MANIFEST.json": {
+    "size_bytes": 11645,
+    "sha256": "72edfc8c7ea42f8e5569c27e750000c9b09405f0af2f2455d4b0b6b780f0051f"
+  },
+  "outputs/EXTERNAL_BALANCE_BRIDGE_ALL_FD.csv": {
+    "size_bytes": 15169,
+    "sha256": "41f8acbaac2548b9100a26a43d29344e2a729a22dc2c8687562cc0d6a6488ad2"
+  },
+  "outputs/E_IKJ_AUDIT_PROJECTION_TOP100_SET_E.csv": {
+    "size_bytes": 3655,
+    "sha256": "dc3d6a174b26bdd9710b219d2dc2f6b00b67715c9cc32f0eff2a6148d74ac388"
+  },
+  "outputs/E_IKJ_HFCE_2022.parquet": {
+    "size_bytes": 4577875,
+    "sha256": "a7299abac22d015a21bae0a8f2525ac7cc41b67cbc480046f22ff8c5717c8fde"
+  },
+  "outputs/FD_SENSITIVITY_SUMMARY.csv": {
+    "size_bytes": 1485,
+    "sha256": "cb7de17315097cce53dd7b690516f9bce576a40a3ec7610c0284e61a123125af"
+  },
+  "outputs/FIVE_SET_WORLD_AND_ROW_SUMMARY.csv": {
+    "size_bytes": 1840,
+    "sha256": "58fb64b612ae13d77e55d1d58d30692e9872edde2cd3e22752294094d5147757"
+  },
+  "outputs/GATE0_REPLICATION.csv": {
+    "size_bytes": 3309,
+    "sha256": "a6e1bebf64584659eef694ce295f411fe03fec5b086fd75f0f10b4272387ea01"
+  },
+  "outputs/GATE1_2_DIAGNOSTICS.json": {
+    "size_bytes": 14727,
+    "sha256": "f854c9e8979bd4110ac6f8245fd0df73d806987fe7c11d65873122cf0af5676a"
+  },
+  "outputs/GATE1_3_SUMMARY.json": {
+    "size_bytes": 12618,
+    "sha256": "8beb25e48fada3d37e6098a1f3f6698776aebc1843eedf144291d6f081279209"
+  },
+  "outputs/GATE2_1_SUMMARY.json": {
+    "size_bytes": 8898,
+    "sha256": "928ddf3c36f33e7f19cd200ecd62133697c1e559d0ca419f92ccbbdffa438b49"
+  },
+  "outputs/GATE2_2_SUMMARY.json": {
+    "size_bytes": 1233,
+    "sha256": "f471c69170ed559cfb4dc54448063cfd2d274ef120dc4cc9c80d490194187bfd"
+  },
+  "outputs/GATE2_3_SUMMARY.json": {
+    "size_bytes": 1126,
+    "sha256": "3473e21d87d92f2d08e487a6070e50b3420d72b683813f03b35e4e2b97a9fe52"
+  },
+  "outputs/GATE2_5_JOURNAL_TARGETS_VERIFIED.json": {
+    "size_bytes": 1447,
+    "sha256": "9b21146603cba4de96ba6bf9bd7a67254baa49d2685e9de614dbb8bfe3f2886e"
+  },
+  "outputs/GATE2_5_LITERATURE_SEARCH_LOG.json": {
+    "size_bytes": 1296,
+    "sha256": "1b9d2d97e58d78dd79f92cc6c2a9a41f27f2ec9113ec62289aade9069a2e5139"
+  },
+  "outputs/GATE2_5_VERIFIED_PRIOR_ART_MATRIX.csv": {
+    "size_bytes": 11497,
+    "sha256": "2db74494c886cd40f0d95c3fbad3ba53e21f1ee59e949d74673bee624c2459d1"
+  },
+  "outputs/GATE2_ALTERNATIVE_MRIO_FEASIBILITY.csv": {
+    "size_bytes": 1492,
+    "sha256": "0836aacad8612ba1c1fbde787177052b9f10dcc864ae58b58b5327e29cc870f7"
+  },
+  "outputs/GATE2_DATA_MANIFEST.csv": {
+    "size_bytes": 3387,
+    "sha256": "f6067df4d8035d6d46b6a3f71d8bd4566c604d01aebc53daad4407a8a08ea36d"
+  },
+  "outputs/GATE2_EXPANDED_VAT_SENSITIVITY.csv": {
+    "size_bytes": 4164,
+    "sha256": "93e608d59a5c4d6bddb377d242ffeab9e209171fe5c0d6f35c3df86f69b91f99"
+  },
+  "outputs/GATE2_ICIO2025_VS_2026_CROSSWALK.csv": {
+    "size_bytes": 7155,
+    "sha256": "14d3b8d9c6d1ce758877c458b5686a95bcf3cd063403021715743dc7c6e927a3"
+  },
+  "outputs/GATE2_INCOME_RECLASSIFICATIONS_2016_2022.csv": {
+    "size_bytes": 414,
+    "sha256": "ea28d96f9061bd23e94311d585047c3c422a70c6a8192b76fe349c1f2d202e9e"
+  },
+  "outputs/GATE2_MISSING_VAT_AUDIT_10_ECONOMIES.csv": {
+    "size_bytes": 3182,
+    "sha256": "a111512fc675016df2bb9fc39ccd79e96f4f22208f49981677bd8a53e1762356"
+  },
+  "outputs/GATE2_MULTIYEAR_COUNTRY_PANEL.csv": {
+    "size_bytes": 139108,
+    "sha256": "33f55d8877c4adfdc189b9d924e12c097e85a4398156c2c1cc9d8343222e7022"
+  },
+  "outputs/GATE2_MULTIYEAR_COUNTRY_PANEL.parquet": {
+    "size_bytes": 77196,
+    "sha256": "2e230ba54c84c67494d6e09322254a1e5ee81f4972d5efbba44f012f25b4c9dc"
+  },
+  "outputs/GATE2_MULTIYEAR_INCOME_GROUPS.csv": {
+    "size_bytes": 9017,
+    "sha256": "f5dd80e4a16949df33f8dcb0c567b3dfd9c6e973186056aaa05db0c7923707eb"
+  },
+  "outputs/GATE2_MULTIYEAR_SECTORS_5GROUP.csv": {
+    "size_bytes": 5525,
+    "sha256": "7203e1c677af406103eb741b827ccad72ba25be3616572446b5849d8483f7fc9"
+  },
+  "outputs/GATE2_MULTIYEAR_SOLVER_DIAGNOSTICS.csv": {
+    "size_bytes": 1430,
+    "sha256": "adbd8cdeaafd458d2ab746e45eff9768c031b0accf36bfdb4189d2da93bc5323"
+  },
+  "outputs/GATE2_MULTIYEAR_VAT_CLEARING.csv": {
+    "size_bytes": 58807,
+    "sha256": "02858f6e1ba81dbd93b18a8f90e7aca32b4e3603fdb0d29be0e35d3101e31107"
+  },
+  "outputs/GATE2_MULTIYEAR_WORLD_5SET.csv": {
+    "size_bytes": 34073,
+    "sha256": "8e91bff335fcf42ed9e2bbdcd900f43cdb8b39a5594f7e96328556ff006234b2"
+  },
+  "outputs/GATE2_PRIOR_ART_FULLTEXT_AUDIT.csv": {
+    "size_bytes": 11497,
+    "sha256": "2db74494c886cd40f0d95c3fbad3ba53e21f1ee59e949d74673bee624c2459d1"
+  },
+  "outputs/GATE2_SOURCE_LOCK.json": {
+    "size_bytes": 9301,
+    "sha256": "28ab3c2e13216bdc61a4b5946674f371218d14847d5785be8a6db86584a318e2"
+  },
+  "outputs/GATE2_TAX_BASE_COUNTRY_ALLOCATIONS.csv": {
+    "size_bytes": 94926,
+    "sha256": "a88c99f0fb15dfdfdf9b8feb7a0a71b4b8a82de9b20a827f2d21af6a5f558425"
+  },
+  "outputs/GATE2_TAX_BASE_SENSITIVITY.csv": {
+    "size_bytes": 3438,
+    "sha256": "ed1cac4d84c46b2c67a615aa58ea1630554fd8ea8869767bbafde378eed76c5d"
+  },
+  "outputs/GATE2_TAX_BASE_TOP_NET_LOSERS.csv": {
+    "size_bytes": 2277,
+    "sha256": "5572ff3fc31f31b7b0241fb97d647052b51d99e15b4145383a27c6d11be9ad6a"
+  },
+  "outputs/GATE2_VAT_STATUS_2016_2022.csv": {
+    "size_bytes": 27147,
+    "sha256": "12458c52106b5bac29b6c9a43de87e10c46216649b7873c238a5488ca6309061"
+  },
+  "outputs/HARDCODE_AUDIT.json": {
+    "size_bytes": 599,
+    "sha256": "4a0b51223d1ea17f10e6514caa7f4db3ad131c25a8956e738b82426d4a81d7c9"
+  },
+  "outputs/HFCE_DIRECT_SUPPLIER_MATRIX_S_kj_va.csv": {
+    "size_bytes": 122281,
+    "sha256": "b2b14925e4d4eb6b387a6c3ac8148afb8c76389d81352056482f915ed9a48ebf"
+  },
+  "outputs/HFCE_ORIGIN_DEST_MATRIX_a_ij.csv": {
+    "size_bytes": 121441,
+    "sha256": "3bc985534d09592dbd23b3152c5587df5fa928078c259e03d3ef2732c4e7c11a"
+  },
+  "outputs/HFCE_VALUATION_BRIDGE.csv": {
+    "size_bytes": 10345,
+    "sha256": "47afb4cb48e8b1981bee1ebc931641b5887e17d8560f8211ac9653c33d5c1f0f"
+  },
+  "outputs/INCOME_GROUP_SUMMARY.csv": {
+    "size_bytes": 1456,
+    "sha256": "19de6a5aea5a96ac801e8b6cc1363bff93c6a86475cc99814bdd0737afe8d5ea"
+  },
+  "outputs/MUTATION_AUDIT.json": {
+    "size_bytes": 3106,
+    "sha256": "26815cdd310e9e0826cb33057ad2d5eecaee40f377976b61424e1e2fa7056fee"
+  },
+  "outputs/NOVELTY_AND_POLICY_MATRIX.csv": {
+    "size_bytes": 13964,
+    "sha256": "4bcba45ad22af995257e3648baa00b3a3a374000d0aa2ad1a71c979745ed1bc5"
+  },
+  "outputs/PERTURBATION_AUDIT.json": {
+    "size_bytes": 836,
+    "sha256": "ab42226bc85e6f1af708151b16fa630d6e7d51bb6d8349dc7d212d978d2f3168"
+  },
+  "outputs/SECTOR_CONCORDANCE_50.csv": {
+    "size_bytes": 4136,
+    "sha256": "d6a3a363ca1526edb15b0f11365ca7d6aebc1b73738c122ee400e058d855db2d"
+  },
+  "outputs/SECTOR_DECOMPOSITION.csv": {
+    "size_bytes": 1515,
+    "sha256": "28ee680ac1421aafb146876ce185f5b0925349dfe5d318629f40fc779910be7e"
+  },
+  "outputs/SECTOR_DECOMPOSITION_5GROUP.csv": {
+    "size_bytes": 1823,
+    "sha256": "0af218420c35f919c30198112b4a4b69a55c0d9a09371c1c037e3f2155d29157"
+  },
+  "outputs/SOURCE_LOCK.json": {
+    "size_bytes": 10692,
+    "sha256": "c68442503e68b1a68cf4701305802051fba0f4bc6cc0a0117138137716eebf13"
+  },
+  "outputs/THIRD_COUNTRY_DECOMPOSITION.csv": {
+    "size_bytes": 48867,
+    "sha256": "5d3a1496776179ea7d94776e321821333487cb356c517cb732c547ed1357a39a"
+  },
+  "outputs/TIVA_BENCHMARK_GATE0_SUBSET.csv": {
+    "size_bytes": 1766,
+    "sha256": "ae8fd96890af15e7890fc5f65532eb39d9bbcc8599e84354a471e86daacaa537"
+  },
+  "outputs/TIVA_BENCHMARK_MARGINALS_81.csv": {
+    "size_bytes": 12599,
+    "sha256": "d6da4212bed5c4ec3b3a41805988f188c3c2c911bc8a8def5ef0a9d6e1e3ae9f"
+  },
+  "outputs/TIVA_CONSVA_COMPARISON.csv": {
+    "size_bytes": 7281,
+    "sha256": "be6351718fc7bf960a22360cc8a2b1f76c9a574de1e8972ce4c186a7d7235f35"
+  },
+  "outputs/VAT_IMPLIED_GDP_RECONCILIATION.csv": {
+    "size_bytes": 7294,
+    "sha256": "29d12405458a8a5c5e326a38d90927eaab2e2ff311dd85d665c4bb17e8b116a6"
+  },
+  "outputs/VAT_POOL_FIVE_SET_DECOMPOSITION.csv": {
+    "size_bytes": 3904,
+    "sha256": "4dae0392bd108c60ec0c69ed59c365b3a41a5c69bec008f1d41b06b7a4855bc6"
+  }
+}
